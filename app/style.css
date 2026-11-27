@@ -1,0 +1,166 @@
+/* Black Friday Deal Finder: dark header, warm paper cards, one accent per verdict. */
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font: 16px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  color: #1c2430;
+  background: #f4f1ea;
+}
+
+a { color: #0b5fff; }
+
+.top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.5rem 1rem;
+  padding: 0.9rem 1.25rem;
+  background: #14181f;
+  color: #fff;
+}
+
+.brand {
+  color: #fff;
+  font-size: 1.25rem;
+  font-weight: 800;
+  text-decoration: none;
+  letter-spacing: -0.02em;
+}
+
+.tag {
+  font-size: 0.85rem;
+  color: #ffd166;
+}
+
+main { max-width: 1100px; margin: 0 auto; padding: 1rem 1.25rem 2rem; }
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0.75rem;
+  margin: 0.25rem 0 1.25rem;
+}
+
+.stats div {
+  background: #fff;
+  border: 1px solid #e2ddd2;
+  border-radius: 10px;
+  padding: 0.7rem 0.9rem;
+}
+
+.stats strong { display: block; font-size: 1.5rem; line-height: 1.1; }
+.stats span { font-size: 0.85rem; color: #5b6470; }
+
+h1 { font-size: 1.7rem; line-height: 1.2; margin: 0.4rem 0 0.5rem; letter-spacing: -0.02em; }
+.lede { max-width: 62ch; color: #3d4654; margin-top: 0; }
+
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem 1rem;
+  align-items: end;
+  background: #fff;
+  border: 1px solid #e2ddd2;
+  border-radius: 10px;
+  padding: 0.8rem 1rem;
+  margin: 1rem 0 0.5rem;
+}
+
+.filters label { font-size: 0.85rem; font-weight: 600; color: #3d4654; display: grid; gap: 0.2rem; }
+.filters input, .filters select {
+  font: inherit;
+  padding: 0.45rem 0.6rem;
+  border: 1px solid #b9c0c9;
+  border-radius: 6px;
+  background: #fff;
+  min-width: 0;
+}
+.filters input[type="search"] { min-width: 15rem; }
+
+.count { color: #5b6470; font-size: 0.9rem; }
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.9rem;
+  margin-top: 0.75rem;
+}
+
+.card {
+  background: #fff;
+  border: 1px solid #e2ddd2;
+  border-radius: 10px;
+  padding: 0.9rem 1rem;
+  display: flex;
+  flex-direction: column;
+}
+
+.card h2 { font-size: 1.05rem; margin: 0 0 0.2rem; line-height: 1.3; }
+.card h2 a { color: inherit; text-decoration: none; }
+.card h2 a:hover { text-decoration: underline; }
+.meta { margin: 0; color: #5b6470; font-size: 0.9rem; }
+.price { font-size: 1.25rem; margin: 0.55rem 0 0; }
+.price s { color: #8a93a0; font-size: 0.95rem; font-weight: 400; }
+.price b { color: #0a7a2e; font-size: 1rem; }
+.price.big { font-size: 1.7rem; }
+.saved { margin: 0.1rem 0 0.5rem; color: #0a7a2e; font-weight: 600; }
+
+.verdict {
+  align-self: flex-start;
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  border-radius: 999px;
+  padding: 0.15rem 0.6rem;
+}
+.verdict.real { background: #0a7a2e; color: #fff; }
+.verdict.good { background: #e8a100; color: #241a00; }
+.verdict.weak { background: #dfe3e8; color: #4a545f; }
+
+.why { margin: 0.45rem 0 0; font-size: 0.9rem; color: #3d4654; }
+.detail-line { margin: 0.3rem 0 0; font-size: 0.9rem; color: #3d4654; font-style: italic; }
+.checked { margin: 0.5rem 0; font-size: 0.85rem; color: #5b6470; }
+.store-link { font-weight: 700; }
+
+.method {
+  margin-top: 1.5rem;
+  background: #fff;
+  border: 1px solid #e2ddd2;
+  border-radius: 10px;
+  padding: 0.9rem 1.1rem;
+}
+.method h2 { margin: 0 0 0.3rem; font-size: 1.1rem; }
+.method p { margin: 0; color: #3d4654; }
+
+.detail { background: #fff; border: 1px solid #e2ddd2; border-radius: 10px; padding: 1.1rem 1.3rem; }
+.detail h1 { margin-top: 0; }
+.detail dl { display: grid; grid-template-columns: 9rem 1fr; gap: 0.25rem 1rem; margin: 1rem 0; }
+.detail dt { font-weight: 700; color: #3d4654; }
+.detail dd { margin: 0; }
+.note { color: #5b6470; font-size: 0.9rem; }
+.empty { font-size: 1.05rem; }
+
+footer {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 1.25rem 1.5rem;
+  color: #5b6470;
+  font-size: 0.9rem;
+}
+
+@media (max-width: 860px) {
+  .grid { grid-template-columns: repeat(2, 1fr); }
+  .stats { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 560px) {
+  .grid { grid-template-columns: 1fr; }
+  .filters input[type="search"] { min-width: 0; width: 100%; }
+  .filters label { width: 100%; }
+  .detail dl { grid-template-columns: 1fr; }
+  .detail dd { margin-bottom: 0.4rem; }
+  h1 { font-size: 1.4rem; }
+}
